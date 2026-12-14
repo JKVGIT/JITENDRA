@@ -1,0 +1,59 @@
+{
+  "name": "JITENDRA VERMA \u2014 Creative Portfolio",
+  "short_name": "JITENDRA VERMA",
+  "description": "Portfolio of JITENDRA VERMA, Co-Founder & CDXO \u2014 blending design, video and technology to craft high-converting digital experiences.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EBD9FF",
+  "theme_color": "#24002F",
+  "categories": [
+    "portfolio",
+    "design",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "View work",
+      "short_name": "Work",
+      "url": "/work"
+    },
+    {
+      "name": "About me",
+      "short_name": "About",
+      "url": "/about"
+    },
+    {
+      "name": "Start a project",
+      "short_name": "Contact",
+      "url": "/contact"
+    }
+  ]
+}
