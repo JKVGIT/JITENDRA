@@ -1,7 +1,8 @@
+
 {
-  "name": "JITENDRA VERMA \u2014 Creative Portfolio",
+  "name": "JITENDRA VERMA — Creative Portfolio",
   "short_name": "JITENDRA VERMA",
-  "description": "Portfolio of JITENDRA VERMA, Co-Founder & CDXO \u2014 blending design, video and technology to craft high-converting digital experiences.",
+  "description": "Portfolio of JITENDRA VERMA, Co-Founder & CDXO — blending design, video and technology to craft high-converting digital experiences.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -15,28 +16,22 @@
   ],
   "icons": [
     {
-      "src": "/jitendra-off.png",
+      "src": "/jkfav.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/jitendra-off.png",
+      "src": "/jkfav.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/jitendra-off.png",
+      "src": "/jkfav.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    },
-    {
-      "src": "jitendra-off.png",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
     }
   ],
   "shortcuts": [
